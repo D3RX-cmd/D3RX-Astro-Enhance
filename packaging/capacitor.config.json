@@ -1,0 +1,10 @@
+{
+  "appId": "com.d3rx.astroenhance",
+  "appName": "D3RX Astro Enhance",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#07090E"
+  }
+}

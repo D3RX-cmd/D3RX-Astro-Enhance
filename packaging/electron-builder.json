@@ -1,0 +1,29 @@
+{
+  "appId": "com.d3rx.astroenhance",
+  "productName": "D3RX Astro Enhance",
+  "directories": {
+    "output": "release-win"
+  },
+  "files": [
+    "dist/**/*",
+    "packaging/electron-main.cjs"
+  ],
+  "extraMetadata": {
+    "main": "packaging/electron-main.cjs"
+  },
+  "win": {
+    "target": [
+      {
+        "target": "nsis",
+        "arch": ["x64"]
+      }
+    ],
+    "icon": "public/pwa-512x512.png"
+  },
+  "nsis": {
+    "oneClick": false,
+    "allowToChangeInstallationDirectory": true,
+    "createDesktopShortcut": true,
+    "createStartMenuShortcut": true
+  }
+}

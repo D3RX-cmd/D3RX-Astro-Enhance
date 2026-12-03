@@ -1,0 +1,6 @@
+{
+  "name": "Sidereal Studio",
+  "description": "Astrophotography image enhancement, upscaling, and editing studio supporting FITS, TIFF, JPEG, and PNG on Windows 11 and Android 17.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
